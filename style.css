@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;800&display=swap');
+
+body {
+  font-family: 'Raleway', sans-serif;
+  margin: 0;
+  background-color: #2a1f1a;
+  color: #fdf5e6;
+  line-height: 1.6;
+}
+
+header {
+  background: url('https://img.freepik.com/premium-photo/marquette-michigan-downtown-waterfront-views_1018561-1673.jpg') center/cover no-repeat;
+  height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+header .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(20, 10, 5, 0.6);
+}
+
+header .header-content {
+  position: relative;
+  z-index: 1;
+  color: #f8e5c2;
+}
+
+header h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+  text-shadow: 0 2px 8px #000;
+}
+
+header p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn {
+  background-color: #b87333;
+  color: #fff;
+  text-decoration: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #d9853b;
+}
+
+.intro, .mission, .story {
+  background-color: #3e2c22;
+  margin: 2rem auto;
+  max-width: 900px;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+}
+
+h2 {
+  text-align: center;
+  color: #ffcc80;
+}
+
+.gallery {
+  background-color: #442f25;
+  padding: 2rem 0;
+  text-align: center;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem auto;
+  max-width: 1000px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.05);
+}
+
+.quote {
+  text-align: center;
+  font-style: italic;
+  background: #241712;
+  padding: 3rem 1rem;
+  font-size: 1.4rem;
+  color: #f1e1c0;
+  box-shadow: inset 0 0 20px rgba(0,0,0,0.5);
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  background-color: #1c120d;
+  color: #f0e4d7;
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: #f8b878;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
